@@ -2,20 +2,26 @@
   "name": "ember-router-generator",
   "version": "2.0.0",
   "description": "MicroLib to add or remove routes from your Ember.js router.",
-  "main": "index.js",
-  "files": [
-    "index.js",
-    "lib/"
-  ],
-  "directories": {
-    "test": "tests"
-  },
-  "scripts": {
-    "test": "mocha tests/**/*-test.js"
+  "homepage": "https://github.com/ember-cli/ember-router-generator",
+  "bugs": {
+    "url": "https://github.com/ember-cli/ember-router-generator/issues"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/ember-cli/ember-router-generator.git"
+  },
+  "license": "MIT",
+  "author": "Adolfo Builes",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "files": [
+    "index.js",
+    "lib/"
+  ],
+  "scripts": {
+    "test": "mocha tests/**/*-test.js"
   },
   "dependencies": {
     "@babel/parser": "^7.14.0",
@@ -31,16 +37,11 @@
     "eslint-plugin-node": "^11.1.0",
     "mocha": "^6.2.2",
     "mocha-eslint": "^5.0.0",
-    "prettier": "^1.19.1"
+    "prettier": "^1.19.1",
+    "release-plan": "^0.18.0"
   },
-  "author": "Adolfo Builes",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/ember-cli/ember-router-generator/issues"
-  },
-  "homepage": "https://github.com/ember-cli/ember-router-generator",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": "8.* || 10.* || >= 12"
-  },
-  "packageManager": "pnpm@12.23.0"
+  }
 }
