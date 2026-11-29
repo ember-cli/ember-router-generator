@@ -1,0 +1,8 @@
+# Unlabeled Changes
+
+* `ember-router-generator`
+  * [#239](https://github.com/ember-cli/ember-router-generator/pull/239) Run CI on GitHub Actions ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#40](https://github.com/ember-cli/ember-router-generator/pull/40) fixed case with leading slash before route ([@savvymas](https://github.com/savvymas))
+
+
+*Cannot plan release until the above changes are labeled*.
