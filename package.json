@@ -1,6 +1,6 @@
 {
   "name": "ember-router-generator",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "MicroLib to add or remove routes from your Ember.js router.",
   "homepage": "https://github.com/ember-cli/ember-router-generator",
   "bugs": {

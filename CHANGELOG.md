@@ -1,5 +1,25 @@
 # ember-router-generator Changelog
 
+## Release (2026-12-08)
+
+* ember-router-generator 2.0.1 (patch)
+
+#### :bug: Bug Fix
+* `ember-router-generator`
+  * [#238](https://github.com/ember-cli/ember-router-generator/pull/238) Parse with our own @babel/parser 7, so Babel 8 apps can generate routes ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#40](https://github.com/ember-cli/ember-router-generator/pull/40) fixed case with leading slash before route ([@savvymas](https://github.com/savvymas))
+
+#### :house: Internal
+* `ember-router-generator`
+  * [#243](https://github.com/ember-cli/ember-router-generator/pull/243) Setup release plan ([@NullVoxPopuli](https://github.com/NullVoxPopuli))
+  * [#240](https://github.com/ember-cli/ember-router-generator/pull/240) Use pnpm 12 and the latest actions, with an actions lockfile ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#239](https://github.com/ember-cli/ember-router-generator/pull/239) Run CI on GitHub Actions ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 3
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+- Savannah James ([@savvymas](https://github.com/savvymas))
+- [@NullVoxPopuli](https://github.com/NullVoxPopuli)
+
 # 2.0.0
 
 * Drop support for Node 4, 6, 9, and 11.
